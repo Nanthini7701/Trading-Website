@@ -1,0 +1,875 @@
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #111;
+      color: #fff;
+    }
+
+ 
+    /* Header */
+    .navBar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+      background: #0d0f0e;
+    }
+    /* Logo */
+    .logoBlock {
+      font-size: 22px;
+      font-weight: bold;
+      color: #c6ff00;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .logoIcon {
+      width: 10px;
+      height: 20px;
+      background: #c6ff00;
+      border-radius: 5px;
+    }
+ .logoIcon1 {
+      width: 10px;
+      height: 30px;
+      background: #c6ff00;
+      border-radius: 5px;
+    }
+    .logoText {
+      font-size: 24px;
+      font-weight: bold;
+      color: #9be01b;
+    }
+    .menuLinks {
+      display: flex;
+      justify-content: space-between;
+      gap: 40px;
+    }
+    .menuLinks a {
+      text-decoration: none;
+      color: #fff;
+      font-size: 16px;
+      transition: 0.3s;
+    }
+    .menuLinks a:hover {
+      color: #9be01b;
+    }
+    .profileIcon {
+      font-size: 20px;
+      cursor: pointer;
+    }
+
+    /* Mobile Menu */
+    .menuToggle {
+      display: none;
+      font-size: 24px;
+      color: #fff;
+      cursor: pointer;
+    }
+
+   
+    /* Hero Layout */
+    .heroContainer {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      height: 100vh;
+      width: 100%;
+    }
+
+    /* Left Section */
+    .leftSide {
+      padding: 80px 50px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      background: rgba(0, 0, 0, 0.7);
+    }
+
+    .tagLine {
+      font-size: 14px;
+      margin-bottom: 15px;
+    }
+
+    .heroHeading {
+      font-size: 42px;
+      font-weight: bold;
+      line-height: 1.3;
+      margin-bottom: 25px;
+    }
+
+    .heroHeading span {
+      color: #c6ff00;
+    }
+
+    /* Users Section */
+    .userInfo {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      margin-bottom: 30px;
+      flex-wrap: wrap;
+    }
+
+    .userImages {
+      display: flex;
+    }
+
+    .userImages img {
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      border: 2px solid #0b0b0b;
+      margin-left: -10px;
+    }
+
+    .userText {
+      font-size: 18px;
+      font-weight: bold;
+    }
+
+    .userText span {
+      display: block;
+      font-size: 14px;
+      font-weight: normal;
+      color: #ccc;
+    }
+
+    /* Arrow Section */
+    .arrowButton {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      cursor: pointer;
+      font-size: 16px;
+      font-weight: bold;
+      flex-wrap: wrap;
+    }
+
+    .circleArrow {
+      width: 60px;
+      height: 60px;
+      background: #c6ff00;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 24px;
+      color: #000;
+    }
+
+    /* Right Side Full Image */
+    .rightSide img{
+      width: 500px;
+      height: 100%;
+      background-size: cover;
+    }
+/*======20=====*/
+ .anniversary-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 40px 20px;
+      text-align: center;
+      position: relative; /* to help center */
+    }
+
+    /* === 20 IMAGE WITH GRADIENT CIRCLE === */
+    .anniversary-number {
+      width: 220px;
+      height: 220px;
+      margin: 0 auto 20px; /* centers horizontally */
+      border-radius: 50%;
+      background: linear-gradient(135deg, #a8ff60, #00ffcc, #0099ff);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 0 30px rgba(168, 255, 96, 0.7);
+    }
+
+    .anniversary-number img {
+      width: 150px;
+      height: auto;
+      display: block;
+    }
+
+    .anniversary-text {
+      font-size: 18px;
+      line-height: 1.6;
+      display: flex;
+      flex-direction: row;
+      margin-bottom: 30px;
+    }
+ .anniversary-text1 {
+      font-size: 18px;
+      line-height: 1.6;
+      margin-bottom: 30px;
+    }
+    .anniversary-highlight {
+      color: #a8ff60;
+      font-weight: bold;
+    }
+
+    .anniversary-image {
+      margin-top: 30px;
+      text-align: right;
+    }
+
+    .anniversary-image img {
+      max-width: 350px;
+      width: 100%;
+      height: auto;
+    }
+
+    .anniversary-bottom {
+      display: flex;
+      justify-content: left;
+      align-items: flex-start;
+     
+      margin-top: 30px;
+    }
+
+    .bottom-left {
+      flex: 1;
+      min-width: 250px;
+      text-align: left;
+      color: white;
+    }
+    .bottom-left span {
+      color: #a8ff60;
+      font-weight: bold;
+    }
+
+    .bottom-right {
+      flex: 1;
+      min-width: 250px;
+      text-align: left;
+      font-size: 14px;
+      color: #ccc;
+    }
+/*3cards**/
+
+
+    .card-container {
+      display: flex;
+      justify-content: center;
+      align-items: flex-end; /* All cards touch bottom */
+      gap: 0; /* No gap between cards */
+      flex-wrap: wrap;
+      margin-left: 250px;
+      max-width: 900px;
+      width: 100%;
+    }
+
+    .card {
+      flex: 1;
+      min-width: 250px;
+      border-radius: 15px 15px 0 0; /* Rounded only top corners */
+      padding: 30px;
+      text-align: center;
+      transition: transform 0.3s ease;
+    }
+
+    /* Left card */
+    .card-left {
+      background: linear-gradient(to bottom, #3a3a3a, #1b1b1b);
+    }
+
+    /* Middle card */
+    .card-middle {
+      background: #c8fb35;
+      color: black;
+      transform: translateY(-10px); /* Lifted higher */
+      box-shadow: 0 6px 20px rgba(0,0,0,0.6);
+      z-index: 2;
+    }
+
+    /* Right card */
+    .card-right {
+      background: linear-gradient(to bottom, #3a3a3a, #1b1b1b);
+    }
+
+    /* Hover effect */
+    .card:hover {
+      transform: translateY(-10px);
+    }
+/*===how it==*/
+
+
+    .workflow-section {
+      text-align: center;
+      padding: 40px 20px;
+      max-width: 1200px;
+      width: 100%;
+    }
+
+    .workflow-title {
+      font-size: 28px;
+      margin-bottom: 50px;
+    }
+
+    .workflow-container {
+      position: relative;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      flex-wrap: wrap;
+    }
+
+    /* Curve line (SVG) */
+    .workflow-line {
+      position: absolute;
+      top: 1780px;
+      left: 0;
+      width: 100%;
+      height: 200px;
+      z-index: 0;
+    }
+     .workflow-line1 {
+      position: absolute;
+      top: 1770px;
+      left: 0;
+      width: 100%;
+      height: 200px;
+      z-index: 0;
+    }
+
+
+    .workflow-step {
+      flex: 1;
+      min-width: 250px;
+      text-align: center;
+      padding: 20px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .workflow-icon {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      background: #1c1f1c;
+      margin: 0 auto 20px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      box-shadow: 0 0 30px 10px rgba(200, 255, 50, 0.5);
+    }
+
+    .workflow-icon img {
+      width: 40px;
+      height: 40px;
+    }
+
+    .workflow-step h3 {
+      margin: 10px 0;
+      font-size: 18px;
+    }
+
+    .workflow-step p {
+      font-size: 14px;
+      line-height: 1.5;
+      color: #c7c7c7;
+    }
+    /*Graph card */
+
+    .wrapper {
+      display: flex;
+      min-height: 100vh;
+      border: 4px solid rgb(178, 248, 73);
+      border-radius: 15px;
+      box-shadow: 0 0 30px 10px rgba(222, 253, 136, 0.5) ;
+      margin: 15px;
+      background: #1c1f1d;
+    }
+
+    /* Sidebar */
+    .side-menu {
+      width: 250px;
+      background: #2d2f2c;
+      padding: 20px;
+    }
+
+    .side-profile {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .side-profile img {
+      width: 70px;
+      height: 70px;
+      border-radius: 50%;
+    }
+
+    .side-profile h3 {
+      margin: 10px 0 5px;
+    }
+
+    .side-profile p {
+      font-size: 13px;
+      color: #ccc;
+    }
+
+    .side-links ul {
+      list-style: none;
+    }
+
+    .side-links ul li {
+      padding: 12px 10px;
+      cursor: pointer;
+      border-radius: 6px;
+      transition: 0.3s;
+    }
+
+    .side-links ul li:hover {
+      background: #3a3f3a;
+    }
+
+    /* Main Content */
+    .main-panel {
+      flex: 1;
+      padding: 20px;
+    }
+
+    .top-info {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 20px;
+    }
+
+    .status-tag {
+      color: #9fef00;
+      font-size: 14px;
+    }
+
+    .summary-boxes {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 15px;
+      margin-bottom: 20px;
+    }
+
+    .summary-card {
+      background: #333834;
+      padding: 15px;
+      border-radius: 10px;
+      text-align: center;
+    }
+
+    .summary-card h4 {
+      margin-bottom: 8px;
+      color: #aaa;
+    }
+
+    .summary-card h2 {
+      color: #9fef00;
+    }
+
+    /* Chart + right stats */
+    .balance-section {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 20px;
+    }
+
+    .balance-card {
+      background: #333834;
+      padding: 20px;
+      border-radius: 10px;
+    }
+
+    .balance-card h3 {
+      margin-bottom: 10px;
+      font-size: 18px;
+    }
+
+    .graph-box {
+      background: #1c1f1d;
+      border-radius: 8px;
+      height: 200px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #aaa;
+      font-size: 14px;
+    }
+
+    .right-stats {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .stat-widget {
+      background: #333834;
+      padding: 20px;
+      border-radius: 10px;
+      text-align: center;
+    }
+
+    .circle-value {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      border: 6px solid #e63946;
+      margin: 0 auto 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+    }
+   
+
+     /* Chart + Goals Section */
+    .chart-goal {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 20px;
+    }
+
+    .chart-card, .goal-card {
+      background: #2f2f2f;
+      border-radius: 10px;
+      padding: 20px;
+    }
+
+    .chart-card h2, .goal-card h2 {
+      font-size: 1rem;
+      margin-bottom: 15px;
+    }
+
+    .goal-stats {
+      display: grid;
+      gap: 20px;
+    }
+
+    .goal-box {
+      background: #3a3a3a;
+      padding: 15px;
+      border-radius: 8px;
+      text-align: center;
+      width: 200px;
+      height: 200px;
+    }
+
+    canvas {
+      width: 100% !important;
+      height: auto !important;
+    }
+ .chart-container {
+      width: 100%;
+      max-width: 700px;
+      background: #2a2a2a;
+      padding: 20px;
+      border-radius: 15px;
+    } 
+    /*Build a*/
+ 
+    .community-container {
+      width: 90%;
+      max-width: 1200px;
+      text-align: center;
+    }
+
+    .community-header h2 {
+      font-size: 2rem;
+      margin-bottom: 10px;
+      color: #00ff88;
+    }
+
+    .community-header p {
+      font-size: 1rem;
+      margin-bottom: 40px;
+      color: #ccc;
+    }
+
+    .community-section {
+      display: grid;
+      grid-template-columns: 3fr ;
+      gap: 15px;
+      margin: 20px;
+    }
+
+    /* Left column (3 images in a row) */
+    .left-column1 {
+      display: flex;
+      flex-direction: row;
+      gap: 15px;
+    }
+
+    .left-column1 img {
+      flex: 1;
+      width: 300px;
+      border-radius: 12px;
+      object-fit: cover;
+    }
+
+    /* Right column (2 images in a row) */
+    .right-column1 {
+      display: flex;
+      gap: 15px;
+    }
+
+    .right-column1 img {
+      flex: 1;
+      width: 250px;
+      border-radius: 12px;
+      object-fit: cover;
+    }
+
+/*========Footer==========**/
+    .footer-container {
+      background: #161718;
+      color: #fff;
+      border: 1px solid gray;
+      padding: 40px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+    }
+
+    /* Logo & Socials */
+    .footer-brand {
+      flex: 1 1 200px;
+    }
+
+    .footer-brand h2 {
+      color: #c4ff00;
+      font-size: 28px;
+      margin-bottom: 20px;
+    }
+
+    .footer-brand p {
+      margin-bottom: 15px;
+      color: #ddd;
+      font-size: 14px;
+    }
+
+    .footer-socials {
+      display: flex;
+      gap: 15px;
+    }
+
+    .footer-socials a {
+      background: #c4ff00;
+      color: #000;
+      font-size: 20px;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: 0.3s;
+    }
+
+    .footer-socials a:hover {
+      background: #fff;
+    }
+
+    /* Footer Links */
+    .footer-links {
+      flex: 1 1 150px;
+      margin-top: 20px;
+    }
+
+    .footer-links h3 {
+      margin-bottom: 12px;
+      font-size: 16px;
+      color: #fff;
+    }
+
+    .footer-links ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .footer-links ul li {
+      margin-bottom: 8px;
+    }
+
+    .footer-links ul li a {
+      text-decoration: none;
+      color: #ddd;
+      font-size: 14px;
+      transition: 0.3s;
+    }
+
+    .footer-links ul li a:hover {
+      color: #c4ff00;
+    }
+
+    /* Newsletter */
+    .footer-newsletter {
+      flex: 1 1 250px;
+      margin-top: 20px;
+    }
+
+    .footer-newsletter h3 {
+      margin-bottom: 12px;
+      font-size: 16px;
+      color: #fff;
+    }
+
+    .footer-input-group {
+      display: flex;
+      margin-bottom: 10px;
+    }
+
+    .footer-input-group input {
+      flex: 1;
+      padding: 10px;
+      border: none;
+      border-radius: 20px 0 0 20px;
+      outline: none;
+    }
+
+    .footer-input-group button {
+      padding: 10px 20px;
+      border: none;
+      background: #c4ff00;
+      color: #000;
+      border-radius: 0 20px 20px 0;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .footer-input-group button:hover {
+      background: #fff;
+    }
+
+    .footer-newsletter p {
+      font-size: 13px;
+      color: #aaa;
+    }
+
+
+ /* Responsive */
+    @media (max-width: 1200px) {
+      .heroWrap {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .leftContent {
+        margin-bottom: 30px;
+      }
+
+      .profileList {
+        justify-content: center;
+      }
+       .heroContainer {
+        grid-template-columns: 1fr;
+        height: auto;
+      }
+
+      .rightSide {
+        height: 50vh;
+      }
+
+      .leftSide {
+        padding: 50px 30px;
+        text-align: center;
+      }
+
+      .userInfo {
+        justify-content: center;
+      }
+
+      .arrowButton {
+        justify-content: center;
+      }
+    }
+    @media (max-width: 768px) {
+      .menuLinks {
+        position: absolute;
+        top: 60px;
+        left: 0;
+        width: 100%;
+        flex-direction: column;
+        background: #0b0b0b;
+        display: none;
+        padding: 15px 0;
+        text-align: center;
+      }
+
+      .menuLinks.showMenu {
+        display: flex;
+      }
+
+      .menuToggle {
+        display: block;
+      }
+       .heroHeading {
+        font-size: 28px;
+      }
+
+      .userImages img {
+        width: 40px;
+        height: 40px;
+      }
+
+      .circleArrow {
+        width: 50px;
+        height: 50px;
+        font-size: 20px;
+      }
+
+      .menuHolder {
+        display: none; /* hide menu on small screens (can make hamburger if needed) */
+      }
+       .exp-image {
+        max-width: 200px;
+      }
+      .card-section {
+        flex-direction: column;
+        align-items: center;
+      }
+      .anniversary-number {
+        width: 160px;
+        height: 160px;
+      }
+      .anniversary-number img {
+        width: 110px;
+      }
+      .anniversary-text {
+        font-size: 16px;
+      }
+      .anniversary-bottom {
+        flex-direction: column;
+        text-align: center;
+      }
+      .bottom-left,
+      .bottom-right {
+        text-align: center;
+        margin-top: 15px;
+      }
+      .anniversary-image img {
+        max-width: 250px;
+      }
+       .wrapper {
+        flex-direction: column;
+      }
+
+      .side-menu {
+        width: 100%;
+      }
+
+      .balance-section {
+        grid-template-columns: 1fr;
+      }
+         .community-section {
+        grid-template-columns: 1fr;
+      }
+      .left-column,
+      .right-column {
+        flex-direction: column;
+      }
+    }

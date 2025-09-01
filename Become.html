@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TRACO Partner</title>
+   <!-- Font Awesome CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+ 
+  <link rel="stylesheet" href="CSS/become.css"> 
+</head>
+<body>
+  <!-- Header -->
+  <header class="navBar">
+     <div class="logoBlock">
+      <div class="logoIcon"></div>
+      <div class="logoIcon1"></div>
+      <span>TRACO</span>
+    </div>
+    <nav class="menuLinks">
+      <a href="index.html">Home</a>
+      <a href="About.html">About Us</a>
+      <a href="Blog.html">Blogs</a>
+      <a href="Become.html">Become a Partner</a>
+    </nav>
+    <div class="profileIcon profileBtn" onclick="window.location.href='Login.html'"><img src="user.png" style="width: 20px;height: 20px;color: white;"/></div>
+  </header>
+  <section class="partner-section">
+    <!-- Left Image -->
+    <div class="partner-img">
+      <img src="handshakeaiback.png" alt="Business Partners">
+    </div>
+
+    <!-- Right Form -->
+    <div class="partner-form">
+      <h2>Welcome to the First Step of Becoming a <span>TRACO</span> Partner</h2>
+      
+      <div class="form-row">
+        <input type="text" id="userName" placeholder="Your Name">
+        <input type="text" id="userPhone" placeholder="Phone Number">
+      </div>
+
+      <div class="form-single">
+        <input type="email" id="userEmail" placeholder="E-Mail Id">
+      </div>
+
+      <div class="form-row">
+        <select id="userCity">
+          <option>Select a City</option>
+          <option>Mumbai</option>
+          <option>Delhi</option>
+          <option>Bangalore</option>
+          <option>Chennai</option>
+        </select>
+        <input type="text" id="userPin" placeholder="Pin Code">
+      </div>
+
+      <button class="submit-btn" onclick="sendOTP()">Send OTP</button>
+
+      <div id="otpMessage" class="otp-message"></div>
+
+      <div class="contact-info">
+        <p>Contact us Alternatively, You can Contact<br> Our Business Partner Team</p>
+        <p>Phone Number : 022 982231</p>
+        <p>Email id : Businesspartner@tranco.in</p>
+      </div>
+    </div>
+  </section>
+ <section class="partner-section1">
+    <h2>People become partners to earn passive income and grow with a trusted brand.</h2>
+    <p>They get access to high commissions, marketing <br>support, and long-term business potential.</p>
+    <div class="underline"></div> <!-- Green underline -->
+
+    <div class="partner-grid1">
+      <!-- Technology -->
+      <div class="partner-card1">
+        <div class="partner-icon1 icon-tech">
+          <i class="fas fa-laptop-code"></i>
+        </div>
+        <div>
+          <h3>Technology</h3>
+          <p>A customer-centric focus on technology <br>with pioneering product launches like <br>TradeTiger, online trading platforms, mobile,<br> and in-person trade through branch offices.</p>
+        </div>
+      </div>
+
+      <!-- Training -->
+      <div class="partner-card1">
+        <div class="partner-icon1 icon-training">
+          <i class="fas fa-chalkboard-teacher"></i>
+        </div>
+        <div>
+          <h3>Training</h3>
+          <p>Comprehensive training for the business<br> partners and their employees at the<br> nearest branch.</p>
+        </div>
+      </div>
+
+      <!-- Research -->
+      <div class="partner-card1">
+        <div class="partner-icon1 icon-research">
+          <i class="fas fa-search-dollar"></i>
+        </div>
+        <div>
+          <h3>Research</h3>
+          <p>In an information-centric business like ours,<br> knowledge makes all the difference. We<br> deliver quality and in-depth research.</p>
+        </div>
+      </div>
+
+      <!-- Marketing Support -->
+      <div class="partner-card1">
+        <div class="partner-icon1 icon-marketing">
+          <i class="fas fa-handshake"></i>
+        </div>
+        <div>
+          <h3>Marketing Support</h3>
+          <p>Facilitating business development by <br>client level events, and activities for<br> your outlet.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!---Footer-->
+
+ <footer class="footer-container">
+
+    <!-- Logo & Socials -->
+    <div class="footer-brand">
+      <h2>TRACO</h2>
+      <p>Get in Touch</p>
+      <div class="footer-socials">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-x-twitter"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+      </div>
+    </div>
+
+    <!-- Links -->
+    <div class="footer-links">
+      <h3>Navigation</h3>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Trade Investor</a></li>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Blogs</a></li>
+        <li><a href="#">Become a Partner</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-links">
+      <h3>Information</h3>
+      <ul>
+        <li><a href="#">Market Explore</a></li>
+        <li><a href="#">Ready Token</a></li>
+        <li><a href="#">Main Option</a></li>
+        <li><a href="#">File Checking</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-links">
+      <h3>Resources</h3>
+      <ul>
+        <li><a href="#">FAQ's</a></li>
+        <li><a href="#">Blogs</a></li>
+        <li><a href="#">Doc</a></li>
+        <li><a href="#">Press Kit</a></li>
+      </ul>
+    </div>
+
+    <!-- Newsletter -->
+    <div class="footer-newsletter">
+      <h3>Newsletter</h3>
+      <div class="footer-input-group">
+        <input type="email" placeholder="Enter Your Email">
+        <button>Subscribe</button>
+      </div>
+      <p>NFT's are Transforming the way Commerce is Transacted.</p>
+    </div>
+
+  </footer>
+<script src="JS/script.js"></script>
+  <script src="JS/become.js">
+   
+  </script>
+
+</body>
+</html>

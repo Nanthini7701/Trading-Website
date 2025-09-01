@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TRACO Blog</title>
+   <!-- Font Awesome CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+ 
+  <link rel="stylesheet" href="CSS/blog.css"> 
+</head>
+<body>
+  <!-- Header -->
+  <header class="navBar">
+     <div class="logoBlock">
+      <div class="logoIcon"></div>
+      <div class="logoIcon1"></div>
+      <span>TRACO</span>
+    </div>
+    <nav class="menuLinks">
+      <a href="index.html">Home</a>
+      <a href="About.html">About Us</a>
+      <a href="Blog.html">Blogs</a>
+      <a href="Become.html">Become a Partner</a>
+    </nav>
+    <div class="profileIcon profileBtn" onclick="window.location.href='Login.html'"><img src="user.png" style="width: 20px;height: 20px;color: white;"/></div>
+  </header>
+
+  <!-- Hero -->
+  <section class="heroSection">
+    <div class="heroContent" >
+      <h2>Don’t Just Gain info</h2>
+      <h3>Build Knowledge</h3>
+      <p style="margin-left: 140px;">Whether you’re a new investor or a market expert, we’ve got something for everyone at the TRACO blog</p>
+    </div>
+     <div class="heroImage">
+      <div class="heroImageWrapper">
+        <img src="girlblackdresss.jpg" alt="Profile">
+        <img src="star.png" class="starTopRight" style="width: 35px;height: 35px;" alt="Star">
+        <img src="star.png" class="starBottomLeft" style="width: 35px;height: 35px;"alt="Star">
+      </div>
+    </div>
+  </section>
+
+  <!-- Tabs -->
+  <div class="tabMenu">
+    <button class="tabButton active" onclick="showTab('stocksTab', this)">Stocks</button>
+    <button class="tabButton" onclick="showTab('mutualsTab', this)">Mutual Funds</button>
+    <button class="tabButton" onclick="showTab('financeTab', this)">Personal Finance</button>
+    <button class="tabButton" onclick="showTab('futuresTab', this)">Futures & Options</button>
+  </div>
+
+  <!-- Stock Cards -->
+  <div id="stocksTab" class="cardContainer show">
+    <div class="infoCard">
+      <img src="laptopwithwaterbottle.jpg" alt="">
+      <h4>Top Performing EV Stocks</h4>
+      <p>5 Mins Read · 20 May 2025<br>Top 5 Performing Stock in EV Sector in India</p>
+    </div>
+    <div class="infoCard">
+      <img src="greencar.jpg" alt="">
+      <h4>Top Rare Earth Stock</h4>
+      <p>4 Mins Read · 05 May 2025<br>Top Rare Earth Stock in India</p>
+    </div>
+    <div class="infoCard">
+      <img src="stockbluecoin.jpg" alt="">
+      <h4>Blue Chip Stock in May 2025</h4>
+      <p>5 Mins Read · 20 May 2025<br>Top 10 Blue Chip Stock to Watch in July 2025</p>
+    </div>
+    <div class="extraCards" style="display:none;">
+      <div class="infoCard">
+        <img src="https://via.placeholder.com/300x150" alt="">
+        <h4>Banking Sector Stocks</h4>
+        <p>6 Mins Read · 28 May 2025<br>Top Banking Sector Stocks to Buy</p>
+      </div>
+      <div class="infoCard">
+        <img src="https://via.placeholder.com/300x150" alt="">
+        <h4>Pharma Stocks</h4>
+        <p>4 Mins Read · 01 June 2025<br>Best Pharma Stocks for Growth</p>
+      </div>
+       
+    </div>
+
+  </div>
+
+           
+      
+  <!-- Mutual Funds -->
+  
+  <div id="mutualsTab" class="cardContainer">
+   <div class="infoCard">
+      <img src="goldcoin.jpg" alt="">
+      <h4>5 Years SIP Trend</h4>
+      <p>5 Mins Read · 20 May 2025<br>A beginner-friendly guide to understanding how mutual funds work, why they matter, and the latest SIP trends in India.</p>
+    </div>
+    <div class="infoCard">
+      <img src="rs.png" alt="">
+      <h4>Nifty Beens V/S Nifty Index</h4>
+      <p>4 Mins Read · 05 Apr 2025<br>From equity to debt to hybrid — learn the key differences between mutual fund types and how they compare with Nifty Index.</p>
+    </div>
+    <div class="infoCard">
+      <img src="coinwithplant.png" alt="">
+      <h4>Benefits of Investing TREPS</h4>
+      <p>2 Mins Read · 20 Jun 2025<br>Explore the pros and cons of investing regularly via SIP or making one-time lump sum investments in mutual funds.</p>
+    </div>
+    <div class="extraCards" style="display:none;">
+      <div class="infoCard">
+        <img src="https://via.placeholder.com/300x150" alt="">
+        <h4>Banking Sector Stocks</h4>
+        <p>6 Mins Read · 28 May 2025<br>Top Banking Sector Stocks to Buy</p>
+      </div>
+      <div class="infoCard">
+        <img src="https://via.placeholder.com/300x150" alt="">
+        <h4>Pharma Stocks</h4>
+        <p>4 Mins Read · 01 June 2025<br>Best Pharma Stocks for Growth</p>
+      </div>
+       
+    </div>
+  </div>
+
+  <!-- Finance -->
+  <div id="financeTab" class="cardContainer">
+  <div class="infoCard">
+      <img src="coinwithplant1.jpg" alt="">
+      <h4>Top Performing EV Stocks</h4>
+      <p>5 Mins Read · 20 May 2025<br>Top 5 Performing Stock in EV Sector in India</p>
+    </div>
+    <div class="infoCard">
+      <img src="logogoldcoin.jpg" alt="">
+      <h4>Top Rare Earth Stock</h4>
+      <p>4 Mins Read · 05 May 2025<br>Top Rare Earth Stock in India</p>
+    </div>
+    <div class="infoCard">
+      <img src="finance.jpg" alt="">
+      <h4>Blue Chip Stock in May 2025</h4>
+      <p>5 Mins Read · 20 May 2025<br>Top 10 Blue Chip Stock to Watch in July 2025</p>
+    </div>
+    <div class="extraCards" style="display:none;">
+      <div class="infoCard">
+        <img src="https://via.placeholder.com/300x150" alt="">
+        <h4>Banking Sector Stocks</h4>
+        <p>6 Mins Read · 28 May 2025<br>Top Banking Sector Stocks to Buy</p>
+      </div>
+      <div class="infoCard">
+        <img src="https://via.placeholder.com/300x150" alt="">
+        <h4>Pharma Stocks</h4>
+        <p>4 Mins Read · 01 June 2025<br>Best Pharma Stocks for Growth</p>
+      </div>
+       
+    </div>
+  </div>
+   
+  <div id="futuresTab" class="cardContainer">
+    <div class="infoCard">
+      <img src="laptopwithwaterbottle.jpg" alt="">
+      <h4>Top Performing EV Stocks</h4>
+      <p>5 Mins Read · 20 May 2025<br>Top 5 Performing Stock in EV Sector in India</p>
+    </div>
+    <div class="infoCard">
+      <img src="greencar.jpg" alt="">
+      <h4>Top Rare Earth Stock</h4>
+      <p>4 Mins Read · 05 May 2025<br>Top Rare Earth Stock in India</p>
+    </div>
+    <div class="infoCard">
+      <img src="stockbluecoin.jpg" alt="">
+      <h4>Blue Chip Stock in May 2025</h4>
+      <p>5 Mins Read · 20 May 2025<br>Top 10 Blue Chip Stock to Watch in July 2025</p>
+    </div>
+    <div class="extraCards" style="display:none;">
+      <div class="infoCard">
+        <img src="https://via.placeholder.com/300x150" alt="">
+        <h4>Banking Sector Stocks</h4>
+        <p>6 Mins Read · 28 May 2025<br>Top Banking Sector Stocks to Buy</p>
+      </div>
+      <div class="infoCard">
+        <img src="https://via.placeholder.com/300x150" alt="">
+        <h4>Pharma Stocks</h4>
+        <p>4 Mins Read · 01 June 2025<br>Best Pharma Stocks for Growth</p>
+      </div>
+       
+    </div>
+    </div>
+   
+  </div>
+    <button class="moreButton" onclick="loadMore(this)">More ↓</button>
+<!---Footer-->
+
+ <footer class="footer-container">
+
+    <!-- Logo & Socials -->
+    <div class="footer-brand">
+      <h2>TRACO</h2>
+      <p>Get in Touch</p>
+      <div class="footer-socials">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-x-twitter"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+      </div>
+    </div>
+
+    <!-- Links -->
+    <div class="footer-links">
+      <h3>Navigation</h3>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Trade Investor</a></li>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Blogs</a></li>
+        <li><a href="#">Become a Partner</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-links">
+      <h3>Information</h3>
+      <ul>
+        <li><a href="#">Market Explore</a></li>
+        <li><a href="#">Ready Token</a></li>
+        <li><a href="#">Main Option</a></li>
+        <li><a href="#">File Checking</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-links">
+      <h3>Resources</h3>
+      <ul>
+        <li><a href="#">FAQ's</a></li>
+        <li><a href="#">Blogs</a></li>
+        <li><a href="#">Doc</a></li>
+        <li><a href="#">Press Kit</a></li>
+      </ul>
+    </div>
+
+    <!-- Newsletter -->
+    <div class="footer-newsletter">
+      <h3>Newsletter</h3>
+      <div class="footer-input-group">
+        <input type="email" placeholder="Enter Your Email">
+        <button>Subscribe</button>
+      </div>
+      <p>NFT's are Transforming the way Commerce is Transacted.</p>
+    </div>
+
+  </footer>
+<script src="JS/script.js"></script>
+
+    <!-- JS -->
+  <script src="JS/blog.js">
+   
+  </script>
+</body>
+</html>
